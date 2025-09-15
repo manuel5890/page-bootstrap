@@ -685,7 +685,6 @@ footer .fondo p{
 /* estilos responsive smartphone */
 @media screen and (max-width: 767px) {
 
-    /* HERO */
     #hero {
         padding: 40px 15px;
     }
@@ -708,13 +707,11 @@ footer .fondo p{
         width: 100%;
     }
 
-    /* Contenedor principal del carrusel */
     #products {
         padding: 20px 0;
         overflow: hidden !important;
     }
 
-    /* Lista de categorías */
     #products ul {
         flex-wrap: wrap;
         width: 100%;
@@ -755,7 +752,6 @@ footer .fondo p{
         right: 5px !important;
     }
 
-    /* Ajustar las tarjetas */
     #products .card-product {
         width: 95% !important;
         max-width: 340px;
@@ -765,7 +761,6 @@ footer .fondo p{
         box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
     }
 
-    /* Imagen más pequeña y centrada */
     #products .card-product .cont-img {
         min-height: 180px;
         display: flex;
@@ -782,7 +777,6 @@ footer .fondo p{
         position: relative;
     }
 
-    /* Información centrada */
     #products .cont-info {
         padding: 15px;
         text-align: center;
@@ -798,14 +792,12 @@ footer .fondo p{
         font-size: 18px;
     }
 
-    /* Botón de agregar compacto */
     #products .card-product button {
         width: 36px;
         height: 36px;
         font-size: 18px;
     }
 
-    /* Ajustar flechas del carrusel */
     #products .slick-arrow {
         width: 30px;
         height: 30px;
@@ -814,11 +806,9 @@ footer .fondo p{
         background: rgba(255,255,255,0.8);
     }
 
-    /* Menos padding en la lista de slides */
     #products .slick-list {
         padding: 10px 0 !important;
     }
-    /* EXPERIENCES */
     #experiences {
         padding: 40px 15px;
     }
@@ -831,7 +821,6 @@ footer .fondo p{
         padding-right: 0;
     }
 
-    /* MATERIALS */
     #materials {
         padding: 40px 15px;
     }
@@ -852,7 +841,6 @@ footer .fondo p{
         padding-right: 0;
     }
 
-    /* REVIEWS */
     #reviews {
         padding: 40px 10px;
         overflow: hidden !important;
@@ -863,7 +851,6 @@ footer .fondo p{
         left: 2.5%;
     }
 
-    /* FOOTER */
     footer {
         padding: 20px 10px;
         text-align: center;
