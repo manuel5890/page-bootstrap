@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panto</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- SLICK CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar navbar-expand-lg bg-transparent">
+            <div class="container">
+                
+                <a class="navbar-brand logo" href="#">Panto</a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#choosing-us">Why choosing-us</a>
+                        </li>                        
+                        <li class="nav-item">
+                        <a class="nav-link" href="#products">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="#experiences">experiences</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="#materials">materials</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="#reviews">Reviews</a>
+                        </li>                        
+                    </ul>
+                </div>
+
+                <button class="bag-button">
+                    <i class="bi bi-bag-fill"></i>
+                    <div class="counter-products">4</div>
+                </button>
+            </div>
+        </nav>
+
+        <div id="hero">
+            <div id="carouselHeroSlidesOnly" class="carousel slide" data-bs-ride="carousel" data-aos="fade-down" data-aos-duration="3000">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                       <h2>Make Your Interior More Minimalistic & Modern</h2>
+                       <p>Turn your room with panto into a lot more minimalist and modern with ease and speed</p>
+                    </div>
+                    <div class="carousel-item">
+                       <h2>Make Your Interior More Minimalistic & Modern</h2>
+                       <p>Turn your room with panto into a lot more minimalist and modern with ease and speed</p>
+                    </div>
+                    <div class="carousel-item">
+                       <h2>Make Your Interior More Minimalistic & Modern</h2>
+                       <p>Turn your room with panto into a lot more minimalist and modern with ease and speed</p>
+                    </div>
+                </div>
+            </div>
+
+            <form action="#" data-aos="fade-up" data-aos-duration="3000">
+                <input type="text" placeholder="Search furniture">
+            <button><i class="bi bi-search"></i></button>
+
+        </form>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="choosing-us">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-md-6" data-aos="fade-down" data-aos-duration="1000" >
+                        <h2>Why <br>Choosing Us</h2>
+                    </div>
+                    <div class="col-lg-3 col-md-6" data-aos="fade-down" data-aos-delay="" data-aos-duration="1500" >
+                        <h3>Luxury facilities</h3>
+                        <p>The advantage of hiring a workspace with us is that givees you comfortable service and all-around facilities.</p>
+                        <a href="#">More info <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                    <div class="col-lg-3 col-md-6" data-aos="fade-down" data-aos-delay="" data-aos-duration="2000" >
+                        <h3>Affordable Price</h3>
+                        <p>You can get a workspace of the highst quality at an affordable price and still enjoy the facilities that are oly here.</p>
+                        <a href="#">More info <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                    <div class="col-lg-3 col-md-6" data-aos="fade-down" data-aos-delay="" data-aos-duration="2500" >
+                        <h3>Many Choices</h3>
+                        <p>We provide many unique work space choices so that you can choose the workspace to your liking.</p>
+                        <a href="#">More info <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products">
+
+            <div class="container">
+
+                <h2>Best Selling Product</h2>
+
+                    <ul class="nav nav-tabs" id="myTab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="chair" data-bs-toggle="tab" data-bs-target="#chair-pane" type="button" role="tab" aria-controls="chair-pane" aria-selected="true">Chair</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="beds" data-bs-toggle="tab" data-bs-target="#beds-pane" type="button" role="tab" aria-controls="beds-pane" aria-selected="false">Beds</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="sofa" data-bs-toggle="tab" data-bs-target="#sofa-pane" type="button" role="tab" aria-controls="sofa-pane" aria-selected="false">Sofa</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="lamp" data-bs-toggle="tab" data-bs-target="#lamp-pane" type="button" role="tab" aria-controls="lamp-pane" aria-selected="false">Lamp</button>
+                        </li>
+
+                    </ul>
+
+                    <div class="tab-content" id="myTabContent">
+                        <div class="tab-pane fade show active" id="chair-pane" role="tabpanel" aria-labelledby="chair" tabindex="0">
+                            <div class="slider-products">
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark (1).png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Baltsar Chair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>299</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark (2).png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Anjay Chair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>519</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark (3).png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Nyantuy Chair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>921</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>                                                                                                                                                                                                
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="beds-pane" role="tabpanel" aria-labelledby="beds" tabindex="0">
+                            <div class="slider-products">
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark (1).png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Baltsar Chair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>299</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark (2).png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Anjay Chair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>519</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark (3).png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Nyantuy Chair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>921</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>                                                                                                                                                                                                
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="sofa-pane" role="tabpanel" aria-labelledby="sofa" tabindex="0">
+                            <div class="slider-products">
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark (1).png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Baltsar Chair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>299</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark (2).png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Anjay Chair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>519</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark (3).png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Nyantuy Chair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>921</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>                                                                                                                                                                                                
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="lamp-pane" role="tabpanel" aria-labelledby="lamp" tabindex="0">
+                            <div class="slider-products">
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark (1).png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Baltsar Chair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>299</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark (2).png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Anjay Chair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>519</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark (3).png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Nyantuy Chair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>921</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-product">
+                                    <div class="cont-img">
+                                        <img src="img/sakarias-armchair-black-sporda-dark-gray__0729767_pe737131_s5_adobespark.png" alt="primera silla">
+                                    </div>
+                                    <div class="cont-info">
+                                        <p class="category">Chair</p>
+                                        <h3>Sakarias Armchair</h3>
+                                        <div class="stars">
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                            <i class="bi bi-star-fill"></i>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4><span>$</span>392</h4>
+                                            <button><i class="bi bi-plus-lg"></i>
+                                        </div>
+                                    </div>
+                                </div>                                                                                                                                                                                                
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </section>
+
+        <section id="experiences">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-6 cont-img">
+                        <img src="img/Rectangle 1446.png" alt="" class="">
+                    </div>
+                    <div class="col-md-6 cont-info">
+                        <h3>experiences</h3>
+                        <h2>we provide you the <br> best experience</h2>
+                        <p>You don’t have to worry about the result because all of these interiors are made by people who are professionals in their fields with an elegant and lucurious style and with premium quality materials</p>
+                        <a href="#">More Info <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="materials">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-6 cont-info">
+                        <h3>Materials</h3>
+                        <h2>Very serious materials for making furniture</h2>
+                        <p>Because panto was very serious about designing furniture for our environment, using a very expensive and famous capital but at a relatively low price</p>
+                        <a href="#">More Info <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                    <div class="col-md-6 cont-img">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <img src="img/Rectangle 1450.png" alt="" data-aos="fade-zoom-in" data-aos-delay="300" data-aos-duration="1000">
+                                <img src="img/Rectangle 1450 (1).png" alt="" data-aos="fade-zoom-in" data-aos-delay="600" data-aos-duration="2000">
+                            </div>
+                            <div class="col-md-8">
+                                <img src="img/Rectangle 1446 (1).png" alt="" data-aos="fade-zoom-in" data-aos-delay="900" data-aos-duration="3000">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews">
+            <div class="container">
+                <h3>TESTIMONIALS</h3>
+                <h2>Our Client Reviews</h2>
+                <div class="slider-reviews">
+                    <div class="card-review">
+                        <img src="img/Group 48095418.png" alt="">
+                        <div class="cont-info">
+                            <img src="img/Ellipse 1131.png" alt="">
+                            <h4>Bang Upin</h4>
+                            <h5>Pedagang Asongan</h5>
+                            <p>“Terimakasih banyak, kini ruanganku menjadi lebih mewah dan terlihat mahal“</p>
+                            <div class="stars">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-review">
+                        <img src="img/Group 48095418.png" alt="">
+                        <div class="cont-info">
+                            <img src="img/Ellipse 1131.png" alt="">
+                            <h4>Bang Upin</h4>
+                            <h5>Pedagang Asongan</h5>
+                            <p>“Terimakasih banyak, kini ruanganku menjadi lebih mewah dan terlihat mahal“</p>
+                            <div class="stars">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-review">
+                        <img src="img/Group 48095418.png" alt="">
+                        <div class="cont-info">
+                            <img src="img/Ellipse 1131.png" alt="">
+                            <h4>Bang Upin</h4>
+                            <h5>Pedagang Asongan</h5>
+                            <p>“Terimakasih banyak, kini ruanganku menjadi lebih mewah dan terlihat mahal“</p>
+                            <div class="stars">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-review">
+                        <img src="img/Group 48095418.png" alt="">
+                        <div class="cont-info">
+                            <img src="img/Ellipse 1131.png" alt="">
+                            <h4>Bang Upin</h4>
+                            <h5>Pedagang Asongan</h5>
+                            <p>“Terimakasih banyak, kini ruanganku menjadi lebih mewah dan terlihat mahal“</p>
+                            <div class="stars">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-review">
+                        <img src="img/Group 48095418.png" alt="">
+                        <div class="cont-info">
+                            <img src="img/Ellipse 1131.png" alt="">
+                            <h4>Bang Upin</h4>
+                            <h5>Pedagang Asongan</h5>
+                            <p>“Terimakasih banyak, kini ruanganku menjadi lebih mewah dan terlihat mahal“</p>
+                            <div class="stars">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-review">
+                        <img src="img/Group 48095418.png" alt="">
+                        <div class="cont-info">
+                            <img src="img/Ellipse 1131.png" alt="">
+                            <h4>Bang Upin</h4>
+                            <h5>Pedagang Asongan</h5>
+                            <p>“Terimakasih banyak, kini ruanganku menjadi lebih mewah dan terlihat mahal“</p>
+                            <div class="stars">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>                                                                                                                      
+                </div>
+                
+            </div>
+        </section>        
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h3>Panto</h3>
+                    <p>The advantage of hiring a workspace with us is that givees you comfortable service and all-around facilities.</p>
+                </div>
+                <div class="col-md-2">
+                    <h5>Services</h5>
+                    <a href="">Email Marketing</a>
+                    <a href="">Campaigns</a>
+                    <a href="">Branding</a>
+                </div>
+                <div class="col-md-2 r">
+                    <h5>Furniture</h5>
+                    <p>Beds</p>
+                    <p>Chair</p>
+                    <p>All</p>                    
+                </div>
+                <div class="col-md-2 s">
+                    <h5>Follow Us</h5>
+                    <a href=""><i class="bi bi-facebook"></i> Facebook</a>
+                    <a href=""><i class="bi bi-twitter"></i> Twitter</a>
+                    <a href=""><i class="bi bi-instagram"></i> Instagram</a>                      
+                </div>
+            </div>
+            <div class="row fondo">
+                <div class="col-md-6">
+                <p>Copyright © 2021</p>
+                </div>
+                <div class="col-md-3">
+                <p>Terms & Conditions</p>
+                </div>
+                <div class="col-md-3">
+                    <p>Privacy Policy</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
